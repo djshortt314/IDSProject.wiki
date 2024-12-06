@@ -1,0 +1,1 @@
+We selected a synthetic cybersecurity dataset generated using ChatGPT. This dataset mimics real-world conditions by including system anomalies, attack scenarios, and normal data. The balanced nature of the dataset ensures robust training and testing of the IDS.
